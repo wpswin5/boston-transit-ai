@@ -1,0 +1,23 @@
+# Core dependencies
+# PyTorch with CPU-only support (uncomment one of the following):
+# For CPU-only:
+torch>=2.0.0
+# For CUDA 11.8:
+# torch>=2.0.0 --index-url https://download.pytorch.org/whl/cu118
+
+# PyTorch related
+torchvision
+pytorch-forecasting
+fastapi>=0.95.0
+uvicorn
+python-dotenv
+pandas>=2.0.0
+numpy>=1.24.0
+geopandas
+folium
+plotly
+dash
+dash-bootstrap-components
+requests
+aiohttp
+python-multipart

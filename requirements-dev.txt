@@ -1,0 +1,36 @@
+# Development dependencies
+# Core dependencies (from requirements.txt)
+# Note: Install PyTorch first using the appropriate command for your system
+# Uncomment one of the following:
+# CPU-only: pip install torch>=2.0.0 torchvision
+# CUDA 11.8: pip install torch>=2.0.0 torchvision --index-url https://download.pytorch.org/whl/cu118
+
+# Then install the rest of the requirements
+-r requirements.txt
+
+# Testing
+pytest
+pytest-cov
+pytest-mock
+
+# Code formatting and quality
+black
+isort
+flake8
+mypy
+pylint
+pre-commit
+
+# Jupyter for interactive development
+jupyter
+jupyterlab
+ipykernel
+
+# Documentation
+sphinx
+sphinx-rtd-theme
+myst-parser
+
+# Development tools
+ipdb
+ipython
